@@ -159,7 +159,7 @@ OtakuMart-DS-Capstone/
 | **Mahnoor** | i245128 | Module 1: Cart & Undo Management (Stack, Dynamic Array). Repository setup and integration. |
 | **Hamna Aman** | i244096 | Module 2: Product Catalogue, Searching & Sorting (Insertion Sort, Bubble Sort, Binary Search, Benchmarking) |
 | **Fatima Jabeen** | i244081 | Module 3: Limited-Edition Preorders (Min-Heap, Priority Queue) |
-| **Nabeel Ahmed** | i245149 | Module 4: Delivery Route Planning (Graph, Adjacency List, Dijkstra, delivery charges) |
+| **Muhammad Nabeel Ahmed** | i245149 | Module 4: Delivery Route Planning (Graph, Adjacency List, Dijkstra, delivery charges) |
 
 All members worked together on the main menu, input validation, store overview, testing, and documentation.
 
